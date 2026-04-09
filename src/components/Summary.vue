@@ -33,7 +33,7 @@
             Open the developer console <a href="#faq">(?)</a> and paste the
             follow code snippet:
             <div class="code-container">
-              <code>JSON.parse(localStorage.getItem("profile")).auth.key</code>
+              <code>JSON.parse(localStorage.getItem("authKey"))</code>
             </div>
           </li>
           <li>Take the output value and paste it into the form below.</li>
